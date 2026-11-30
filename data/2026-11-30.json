@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-30",
+  "count": 10,
+  "headline": "黎曼猜想证明通过独立验证",
+  "news": [
+    {
+      "title": "黎曼猜想 7.6 万行 Lean 证明通过 MIT 与滑铁卢大学独立验证",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513484.html",
+      "date": "2026-11-28",
+      "category": "research",
+      "summary": "此前 11 月 20 日由 Anthropic 研究版 Claude 与研究员 Luke Sernau 合作宣称的黎曼猜想证明，其约 7.6 万行 Lean 精简版于 11 月 26 日公开后，28 日通过 MIT 与滑铁卢大学两组研究人员的独立验证：滑铁卢团队 794 个模块全部编译成功、Lean 内核逐项复核零拒绝；MIT 在隔离环境两台机器上得到逐字节一致的证明文件，六种检查器全部通过。验证确认证明覆盖经典黎曼猜想及狄利克雷 L 函数推广共五项定理，仅依赖 Lean 三条标准公理，但克莱数学研究所仍将其标注为「Active」，完整同行评审尚未完成。"
+    },
+    {
+      "title": "中国电信发布 2850 亿参数开源模型 Xing4.1-Preview，8192 张昇腾完成训练",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "date": "2026-11-28",
+      "category": "model",
+      "summary": "中国电信发布千亿级开源模型 Xing4.1-Preview，采用 MoE 架构，总参数 2850 亿、单 token 激活 170 亿，支持百万 token 上下文，主打代码与长程 Agent 任务。该模型完全基于 8192 张昇腾 910C 和昇思 MindSpore 训练，并同步开放权重与 32 页技术报告，在 SuperCLUE 11 月智能体、代码场景榜单位列前三。"
+    },
+    {
+      "title": "Nature：传闻 AI 实验室已掌握多项式时间破解公钥加密的算法",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "date": "2026-11-26",
+      "category": "research",
+      "summary": "Nature 11 月 26 日报道，多位计算机科学家在社交媒体上称 OpenAI、Anthropic 等头部实验室据传已发现可在多项式时间内破解 RSA 等公钥密码体系的算法，得州大学奥斯汀分校的 Scott Aaronson 表示「几乎确信实验室正握有一枚或多枚重磅炸弹」，但细节尚未证实。报道同时指出，OpenAI 与 Anthropic 本周分别公布「VP≠VNP」及矩阵乘法指数精确为 9/4 等理论计算机科学成果，让研究者对密码数学的走向既担忧又谨慎乐观。若传闻属实，将直接动摇互联网银行、通信与政府加密所依赖的安全基础。"
+    },
+    {
+      "title": "42 州总检察长联手阻止 Character.AI 出售用户聊天记录",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "date": "2026-11-26",
+      "category": "policy",
+      "summary": "美国 42 个州的总检察长组成两党联盟，要求破产法院阻止 Character.AI 出售逾 2100 万个美国账户的私密聊天记录，其中超过 210 万账户属于未成年人。各州指出该交易未要求买方遵守现有隐私政策、未提供数据删除渠道，也可能违反多州将于 2027 年 1 月生效的聊天机器人监管法规。"
+    },
+    {
+      "title": "英伟达 CEO 黄仁勋本周将赴美国国会作证",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "date": "2026-11-29",
+      "category": "policy",
+      "summary": "黄仁勋周二将先接受众议院情报、外交事务等三个委员会的闭门质询，周四再出席参议院银行委员会公开听证。议员将重点追问其与疑似中国情报人员 Alice Huang 的关系，以及英伟达芯片经中间商流入中国的问题，两党均表示不会轻易让此事翻篇。"
+    },
+    {
+      "title": "英伟达暂停向东南亚发运服务器，审查转口合规风险",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "date": "2026-11-26",
+      "category": "business",
+      "summary": "英伟达已要求戴尔、超微等制造伙伴暂停向马来西亚、新加坡、泰国和印尼发运服务器，以评估当地伙伴是否遵守美国出口要求，暂停期限未定。美方担心中国企业通过东南亚数据中心远程调用英伟达芯片，据智库 Institute for Progress 估算，这类算力约占中国 AI 算力的 24%。"
+    },
+    {
+      "title": "OpenAI 反诉苹果：指控其非法施压供应商、窃取商业机密",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "2026-11-28",
+      "category": "business",
+      "summary": "OpenAI 对苹果今夏提起的商业秘密诉讼发起反诉，指控苹果在 OpenAI 筹备硬件产品之际「非法施压供应商」不得与其合作，并以宽泛的雇佣限制阻挠其招募工程师，同时指控苹果窃取商业机密。苹果回应称这是「转移视线」，两家公司自 2024 年 Siri 合作以来关系急剧恶化。"
+    },
+    {
+      "title": "Nature Machine Intelligence：EVA 长上下文 RNA 基础模型实现多类 RNA 从头设计",
+      "source": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/articles/s42256-026-01321-w",
+      "date": "2026-11-27",
+      "category": "research",
+      "summary": "研究团队在《Nature Machine Intelligence》发表 EVA（Evolutionary Versatile Architect），基于 1.14 亿条覆盖进化多样性的全长 RNA 序列训练，融合混合专家架构与 8192 token 上下文窗口，统一支持突变适应度预测和可控序列生成。模型可从头设计并优化 tRNA、适配体、CRISPR guide RNA 以及 mRNA、环状 RNA 疗法；湿实验中最佳适配体的荧光强度与结合亲和力较阳性对照提升约两倍，并在 9 项基准中的 7 项达到当前最优。"
+    },
+    {
+      "title": "奇算光启完成新一轮超 5 亿元融资，天使轮累计近 10 亿元",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15387857.html",
+      "date": "2026-11-30",
+      "category": "business",
+      "summary": "上海光计算芯片公司奇算光启完成新一轮超 5 亿元融资，天使系列轮次累计融资近 10 亿元。本轮由一家头部科技企业的战略投资方与一家全球顶级风险投资机构联合领投，深创投、中科创星、BV 百度风投、高瓴创投等新老股东参与。资金将主要用于光计算芯片迭代、光电协同系统集成及 AI 基础设施软件研发。"
+    },
+    {
+      "title": "印度 AI 编程公司 Rocket 融资告吹，将于年底关停",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "date": "2026-11-29",
+      "category": "business",
+      "summary": "印度「氛围编程」创业公司 Rocket 通知用户将于 12 月 31 日停止服务。此前投资人因联合创始人兼 CEO 突发重病取消了一轮 4000 万至 5000 万美元融资，公司仅剩数月现金流。该公司累计融资 2520 万美元，曾获 Salesforce Ventures 与 Accel 投资，但据报尽调对其营收数据提出疑点，融资谈判已陷入僵局。"
+    }
+  ]
+}
