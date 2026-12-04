@@ -33,7 +33,7 @@
       "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra",
       "date": "2026-12-03",
       "category": "research",
-      "summary": "DeepMind Superhuman Reasoning 团队与 Cogentic 合作，利用内部版 Gemini 4 驱动的 Cogentic 框架，在数学家 Carlo Pagano 引导下给出虚二次域类群 5-挠子群平均大小等于 2 的证明，与 Cohen–Lenstra 启发式预测一致；另一篇论文还给出了二次域类群 3-挠率二阶矩有界的结论。两篇论文的主要定理均以 Lean 4 完成形式化验证，被视为 AI 在纯数学研究上从「辅助计算」走向「自主攻坚」的标志性进展。"
+      "summary": "DeepMind Superhuman Reasoning 团队与 Cogentic 合作，利用内部版 Gemini 4 驱动的 Cogentic 框架，在数学家 Carlo Pagano 引导下给出虚二次域类群 5-挠子群平均大小等于 2 的证明，与 Cohen–Lenstra 启发式预测一致；另一篇论文还给出了二次域类群 3-挠率二阶矩有界的结论。团队称，两篇论文的主要定理均已用 Lean 4 形式化，并在未引入额外公理的情况下通过验证；Lean 4 代码尚待公开。"
     },
     {
       "title": "DeepSeek 发布 AI 系统性风险管理政策，拟对最强模型设置开源门槛",
@@ -60,12 +60,12 @@
       "summary": "UC Berkeley BAIR 推出 FrontierCS 2 基准，从 48 篇已发表计算机论文的官方代码库中删除核心贡献，要求智能体在 5 小时内提交补丁，并在所有指标和隐藏工作负载上超过原作者代码才算通过。20 个模型测试中，Claude Opus 5.5 以 28/48（58%）领先，Gemini 4 Carbon/Argon 通过 26 项，前三名在能力指数上仅差不到 1 分，显示顶尖智能体已能完成相当一部分真实科研工程工作。"
     },
     {
-      "title": "上海创智学院发布 2660 亿参数开源基座 Nex N3-266B-Base",
+      "title": "上海创智学院公布 Nex N3-266B-Base，模型权重尚待发布",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/514531.html",
       "date": "2026-12-02",
       "category": "model",
-      "summary": "上海创智学院正式发布从零预训练的基础模型 Nex N3-266B-Base，总参数 2660 亿、激活参数 130 亿，预训练使用约 15.8 万亿 token，支持 100 万 token 上下文。模型以 DeepSeek-V4 的稀疏注意力与混合专家设计为基础，并在前三层改用稠密前馈网络。该模型由以学生为主力的团队在不到半年内完成全链路训练，官方称其跻身同尺寸开源基座第一梯队，并将在近期开源权重、数据与评测体系。"
+      "summary": "上海创智学院公布从零预训练的基础模型 Nex N3-266B-Base，总参数 2654 亿、每个 token 激活 138 亿参数，预训练使用约 15.8 万亿 token，支持 100 万 token 上下文。模型以 DeepSeek-V4 的稀疏注意力与混合专家设计为基础，并在前三层改用稠密前馈网络。该模型由以学生为主力的团队在不到半年内完成全链路训练，官方称其跻身同尺寸开源基座第一梯队。官方仓库将模型权重、Tiny-SFT 数据集和技术报告标为待发布。"
     },
     {
       "title": "亚马逊下架违规儿童 AI 玩具，要求卖家预先审核",
