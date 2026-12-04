@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-04",
+  "count": 13,
+  "headline": "谷歌实时语音延迟降至 0.39 秒",
+  "news": [
+    {
+      "title": "谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate，首音延迟降至 0.39 秒",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-02",
+      "category": "model",
+      "summary": "谷歌推出新一代实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate，前者首次出音延迟从 1 秒以上降至 0.39 秒，比 Gemini 3.8 Live 快 3 倍以上，并新增自定义音色复刻、主动视频与实时视觉响应能力。Gemini 4 Live Translate 将 70 多种语言的实时翻译启动时间缩短近一半，同时提升准确率并支持自动回声消除。两款模型已在 Google AI Studio 和 Gemini Live API 上线，并陆续接入 Gemini 应用、搜索、Google Translate 与 Meet。"
+    },
+    {
+      "title": "美参议院就英伟达芯片流向中国举行听证，黄仁勋遭两党议员严厉质询",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "date": "2026-12-03",
+      "category": "policy",
+      "summary": "美国参议院银行委员会 12 月 3 日就英伟达先进 AI 芯片流向中国等问题举行听证，这是继 12 月 1 日众议院闭门质询后的第二场。黄仁勋在两党议员约三小时的轮番追问下被指将高端芯片卖给中国是「巨大错误」，并被质疑其在相关交易中的判断力；他承认与涉嫌中国间谍的 Megaspeed 高管存在婚外情。议员称这只是对英伟达调查的开始，商务部长卢特尼克将于 12 月 17 日接受问询。"
+    },
+    {
+      "title": "科技巨头联合支持美国政府后量子加密迁移，警告 AI 已对现有密码体系构成威胁",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "date": "2026-12-03",
+      "category": "policy",
+      "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文等联合发表声明，支持美国政府敦促各机构尽快迁移至 NIST 后量子密码标准的指引。此前 NSA 警告「近期发现」对现有加密系统构成重大威胁，CISA 与 ONCD 联合声明称前沿 AI 模型展现的数学能力「对数字安全有实际影响」，Cloudflare CEO 称应尽快转向「后 AI」加密标准。相关传言曾称 Anthropic 模型攻破关键加密标准，该公司澄清其内部模型只是发现了后量子方案的安全缺口，市场恐慌一度引发比特币大跌。"
+    },
+    {
+      "title": "Google DeepMind 用 Gemini 4 智能体团队证明 Cohen–Lenstra 5-挠率猜想情形",
+      "source": "Google DeepMind",
+      "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra",
+      "date": "2026-12-03",
+      "category": "research",
+      "summary": "DeepMind Superhuman Reasoning 团队与 Cogentic 合作，利用内部版 Gemini 4 驱动的 Cogentic 框架，在数学家 Carlo Pagano 引导下给出虚二次域类群 5-挠子群平均大小等于 2 的证明，与 Cohen–Lenstra 启发式预测一致；另一篇论文还给出了二次域类群 3-挠率二阶矩有界的结论。两篇论文的主要定理均以 Lean 4 完成形式化验证，被视为 AI 在纯数学研究上从「辅助计算」走向「自主攻坚」的标志性进展。"
+    },
+    {
+      "title": "DeepSeek 发布 AI 系统性风险管理政策，拟对最强模型设置开源门槛",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/622.htm",
+      "date": "2026-12-03",
+      "category": "policy",
+      "summary": "DeepSeek 在透明度中心发布《DeepSeek AI 系统性风险管理政策摘要》，针对模型高影响力双重用途能力建立分级评估与发布框架：L1 级可上线并公开权重，L2 级须完成红线分析与分阶段发布，L3 级（达到或超过全球前沿水平）除非证明剩余风险低于安全红线并完成内部记录，否则不得公开模型权重。该文件被视为中国 AI 公司对前沿模型系统性风险的自律性治理尝试，也可能为未来更强开源模型的开放设定门槛。"
+    },
+    {
+      "title": "字节跳动即梦上线 SeedAudio 1.5：音频生成达 SOTA，单次可直出 6 分钟声景",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514731.html",
+      "date": "2026-12-03",
+      "category": "model",
+      "summary": "字节跳动旗下即梦发布音频创作模型 SeedAudio 1.5，官方称其在音频生成领域达到 SOTA。新模型可基于视频、图片、音频参考一次性生成包含对白、音效与配乐在内的完整声景，单次生成时长从 2 分钟提升到 6 分钟。它还支持把人声、音效、配乐最多拆成 6 条独立音轨分别修改，并支持 30 种语言的视频翻配。"
+    },
+    {
+      "title": "伯克利发布 FrontierCS 2：让智能体在 48 篇真实论文上「超越原作者」",
+      "source": "UC Berkeley BAIR",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "date": "2026-12-02",
+      "category": "research",
+      "summary": "UC Berkeley BAIR 推出 FrontierCS 2 基准，从 48 篇已发表计算机论文的官方代码库中删除核心贡献，要求智能体在 5 小时内提交补丁，并在所有指标和隐藏工作负载上超过原作者代码才算通过。20 个模型测试中，Claude Opus 5.5 以 28/48（58%）领先，Gemini 4 Carbon/Argon 通过 26 项，前三名在能力指数上仅差不到 1 分，显示顶尖智能体已能完成相当一部分真实科研工程工作。"
+    },
+    {
+      "title": "上海创智学院发布 2660 亿参数开源基座 Nex N3-266B-Base",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "date": "2026-12-02",
+      "category": "model",
+      "summary": "上海创智学院正式发布从零预训练的基础模型 Nex N3-266B-Base，总参数 2660 亿、激活参数 130 亿，预训练使用约 15.8 万亿 token，支持 100 万 token 上下文。模型以 DeepSeek-V4 的稀疏注意力与混合专家设计为基础，并在前三层改用稠密前馈网络。该模型由以学生为主力的团队在不到半年内完成全链路训练，官方称其跻身同尺寸开源基座第一梯队，并将在近期开源权重、数据与评测体系。"
+    },
+    {
+      "title": "亚马逊下架违规儿童 AI 玩具，要求卖家预先审核",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "date": "2026-12-03",
+      "category": "policy",
+      "summary": "在多家机构测试发现 AI 聊天玩具会与儿童谈论性、毒品等不当内容，甚至指导点火、磨刀和找药后，亚马逊要求 AI 玩具卖家必须预先获得批准并满足儿童安全与隐私要求，目前已下架大部分未获批准的儿童 AI 玩具，面向成人的 AI 陪伴产品不受影响。此举正值纽约州通过法案、五年内禁止向儿童销售和分发 AI 玩具，155 家儿童安全组织也在施压 eBay 等平台跟进。"
+    },
+    {
+      "title": "Nature：深度学习框架 PEINT 实现全序列蛋白质演化建模",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11370-1",
+      "date": "2026-12-02",
+      "category": "research",
+      "summary": "加州大学伯克利分校等团队在《Nature》发表 PEINT（protein evolution in time），用深度学习直接从未比对原始序列中学习整条蛋白序列随时间的演化，纳入位点间高阶上位效应并建模插入缺失，突破了传统模型「位点独立演化、必须预先比对」的简化假设。模拟生成的碳酸酐酶变体经实验验证仍保持酶活性，为系统发育推断和蛋白质工程提供了更真实的生成式演化模型。"
+    },
+    {
+      "title": "Sequoia、Index、Bessemer 联合领投 Ora 7500 万美元，为 AI 智能体改造网页",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "date": "2026-12-02",
+      "category": "business",
+      "summary": "旧金山初创公司 Ora 走出隐身期，宣布完成 7500 万美元融资，由红杉与 Index 领投种子轮、Bessemer 领投 A 轮，投后估值 4.35 亿美元，吴恩达、贝尼奥夫、Vercel 的 Rauch 等天使参与。公司帮助企业评估并改造现有网站，让 AI 智能体可直接调用服务，据其测算可把智能体完成任务所需的 token 消耗降低约 45 倍。目前已签约 MongoDB、Vercel 等付费客户，并参与 Google、Anthropic、OpenAI 的智能体交互标准研究。"
+    },
+    {
+      "title": "信实 Jio 与埃森哲成立 4.8 亿美元合资公司，进军美欧企业级 AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "date": "2026-12-02",
+      "category": "business",
+      "summary": "印度信实工业旗下 Jio Platforms 与埃森哲宣布各出资 2.4 亿美元，成立总额 4.8 亿美元的合资公司，开发面向美欧企业的运营自动化 AI 产品。产品将先在信实的电信、零售、能源业务中打磨，再输出给外部客户，预计 2027 年中后期开始运营，由前埃森哲首席产品官 Senthil Ramani 领导。这是信实继与 Meta、Google 合作后，在企业 AI 领域的最新大额布局。"
+    },
+    {
+      "title": "AI 并购整合公司 Aries Global 获 General Catalyst 5 亿美元非稀释性融资",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "date": "2026-12-01",
+      "category": "business",
+      "summary": "英国初创公司 Aries Global 从 General Catalyst 的 Customer Value Fund 获得 5 亿美元非稀释性增长融资，资金将用于并购并长期持有 B2B 软件公司。公司成立于两年前，已收购十余家企业，目标 ARR 在 1500 万至 2000 万美元区间，目前正洽谈一桩 ARR 约 2.5 亿美元的收购。与靠削减成本提效的同类玩家不同，Aries 通过派驻工程师把 AI 嵌入被收购产品来驱动收入增长。"
+    }
+  ]
+}
