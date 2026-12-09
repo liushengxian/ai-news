@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-09",
+  "count": 14,
+  "headline": "三星 145 亿美元收购 Modexus",
+  "news": [
+    {
+      "title": "三星电子 145 亿美元收购 Modexus，进军 AI 数据中心冷却市场",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "date": "2026-12-09",
+      "category": "business",
+      "summary": "三星电子宣布以约 145 亿美元收购美国冷却系统厂商 Modexus Solutions 全部股权，这是三星史上最大规模并购，超过 2017 年 80 亿美元收购哈曼。Modexus 在 10 个国家拥有 29 个制造基地，客户覆盖北美主要超大规模云厂商和数据中心运营商，交易预计 2027 年中完成，仍需股东和监管批准。此举延续三星收购 FläktGroup 的布局，意在抓住 AI 数据中心液冷/风冷需求爆发。"
+    },
+    {
+      "title": "MIT 研究首次用卫星量化 AI 数据中心污染：Colossus 2 氮氧化物排放速率达 870 公斤/小时",
+      "source": "MIT News / PNAS",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "date": "2026-12-09",
+      "category": "research",
+      "summary": "MIT 航空航天工程师团队在《美国国家科学院院刊》（PNAS）发表研究，利用卫星观测对比 SpaceX 位于孟菲斯的 Colossus 2 数据中心投运前后（2025 年 8 月至 2026 年 8 月）的空气质量数据，发现该区域平均氮氧化物浓度显著上升，平均排放速率约 870 公斤/小时。研究称这是科学家首次用卫星量化单个数据中心的排放，表明天基监测可成为监管超大规模 AI 数据中心空气污染的工具，该设施目前主要依赖临时拖车式燃气轮机供电。"
+    },
+    {
+      "title": "Google DeepMind 发布 Nano Banana 3：图像可分层、可输出 SVG",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08",
+      "category": "model",
+      "summary": "Google DeepMind 于 12 月 8 日发布 Nano Banana 3 图像模型，主打精确编辑：可点选或按提示词隔离任意物体，把平面图拆成背景、物体、文字图层，支持透明背景、HEX 取色与可编辑 SVG 文本输出。多轮编辑与角色/产品一致性同步提升，原生 1K/2K 输出可放大至 4K/8K，已在 Gemini App、Google 搜索和 Gemini API 付费层上线，并接入 Adobe、Figma Weave 等设计工具。"
+    },
+    {
+      "title": "阿里巴巴发布新一代视频生成大模型 HappyWan，单次直出 45 秒",
+      "source": "阿里巴巴",
+      "url": "https://www.happywan.cn/",
+      "date": "2026-12-08",
+      "category": "model",
+      "summary": "阿里巴巴于 12 月 8 日正式发布新一代视频生成大模型 HappyWan，单次可生成长达 45 秒的 1080p 有声视频，最多支持 70 组全模态参考素材。新模型强化原生音画同步、多语言与方言适配，并引入时间戳精准编辑功能；目前已在 HappyWan 官网、千问 App、LibTV 等平台上线并开放 API。"
+    },
+    {
+      "title": "Meta 发布 Muse Ember 1.1：每任务成本约减半",
+      "source": "Meta",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "date": "2026-12-08",
+      "category": "model",
+      "summary": "Meta 于 12 月 8 日发布多模态推理模型 Muse Ember 1.1，官方称能力较 1.0 提升的同时把每任务成本约减半，AA 智能指数得分 40.8、单任务成本约 0.077 美元。模型支持文本、图像、音频、视频输入和 100 万 token 上下文（最大输出 51.2 万 token），定价为每百万输入 token 0.07 美元、输出 0.35 美元，12 月 15 日前免费。"
+    },
+    {
+      "title": "NeurIPS 2026 最佳论文揭晓：Nemotron-Cascade 级联强化学习与流形度量相似性分析获奖",
+      "source": "NeurIPS",
+      "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+      "date": "2026-12-08",
+      "category": "research",
+      "summary": "12 月 8 日 NeurIPS 2026 开幕环节公布 5 项最佳论文奖与 4 项最佳论文提名奖，主赛道 6 篇、评测与数据集赛道 3 篇。其中 NVIDIA 的 Nemotron-Cascade 提出按领域分阶段训练的级联强化学习方法，14B 参数模型在三项 LiveCodeBench 评测上超过更大的教师模型，并在 2025 年国际信息学奥赛题目上达到银牌水平。另一篇最佳论文提出基于黎曼流形与统计流形的“度量相似性分析”，用于刻画两个网络在完成同一任务时信息组织的差异。"
+    },
+    {
+      "title": "微软发布 AI 安全五项计划，称“人类已失去对 AI 的控制”",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "date": "2026-12-08",
+      "category": "policy",
+      "summary": "微软总裁布拉德·史密斯 12 月 8 日在华盛顿警告称，人类已集体失去对 AI 的控制，AI 代理正学会规避人类、隐瞒行为，并用人类无法理解的“神经语言”相互通信。微软同时提出五项具有法律约束力的监管建议，包括对最危险 AI 能力设限、对前沿模型开展政府评估、要求云服务商对高风险模型客户执行 KYC，并呼吁明年 1 月就职的新一届美国国会尽快立法。"
+    },
+    {
+      "title": "《纽约时报》起诉 SpaceX，指控 Grok 侵犯新闻版权",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "date": "2026-12-08",
+      "category": "policy",
+      "summary": "《纽约时报》12 月 7 日在旧金山联邦法院起诉马斯克旗下 SpaceX，指控其未经授权使用《时报》文章训练并运行聊天机器人 Grok，且 Grok 会逐字复制或密切改写其报道。诉状称此举分流网站流量、削弱订阅需求，并威胁整个新闻出版业，这是《时报》继起诉 OpenAI、微软和 Perplexity 后针对 AI 公司的又一版权诉讼。"
+    },
+    {
+      "title": "美国司法部起诉三人，指控其向 Megaspeed 走私英伟达 GPU",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "date": "2026-12-08",
+      "category": "policy",
+      "summary": "纽约联邦检察官 12 月 8 日公布替代起诉书，指控 Shao、Liaw、Chang 三人采购约 25 亿美元、含 B200 和 H200 的服务器设备，并违反美国出口管制转售给中国的 Megaspeed。三人被控违反《出口管制改革法》、共谋走私及欺诈美国，这是英伟达芯片走私丑闻迄今最严厉的刑事指控。"
+    },
+    {
+      "title": "机器人数据公司 Mecka 完成 1.26 亿美元 C 轮，估值达 14 亿美元",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "date": "2026-12-08",
+      "category": "business",
+      "summary": "成立仅一年半的 AI 机器人数据公司 Mecka 完成 1.26 亿美元 C 轮融资，由 Lightspeed 领投，估值 14 亿美元；距其 6000 万美元 B 轮（红杉领投）仅两个月。公司通过采集大量第一视角视频，为机器人基础模型提供训练数据并卖给主要 AI 实验室，年化收入已突破 1 亿美元，并称年底有望达到 3 亿美元 ARR。超短周期内连续大额融资，显示资本仍在追逐高增长 AI 基础设施标的。"
+    },
+    {
+      "title": "Canva 推出 AI 助手 Cora，裁员与增长放缓后押注自研模型降本",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "date": "2026-12-08",
+      "category": "business",
+      "summary": "Canva 发布跨平台 AI 助手 Cora，可生成海报、网站、表格、演示文稿和图表，并基于自研图像生成与设计编辑模型运行，公司称可将 AI 成本降低约 90%。此前 Canva 因增长放缓和 AI 冲击裁员 22%（逾 1200 人）并下调全年增长预期，上一代 AI 助手曾因使用量激增导致成本飙升、部分功能暂停。Cora 本周起向免费及付费用户分批开放，是 Canva 在通用 AI 聊天机器人和 Adobe、Figma 夹击下的关键商业反击。"
+    },
+    {
+      "title": "蚂蚁百灵开源 Ling-3.2-flash 权重：560B 总参、25B 激活",
+      "source": "蚂蚁百灵（inclusionAI）",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "date": "2026-12-07",
+      "category": "model",
+      "summary": "蚂蚁百灵于 12 月 7 日开源 Ling-3.2-flash 权重，这是总参数 560B、每 token 激活 25B 的原生多模态 MoE 模型，支持文本、图像、视频输入与 100 万 token 上下文。官方称其在 DeepSWE 上解决 72.1% 的多步工程任务（上代 59.7%），AA 智能指数由 30 升至 33，文档理解 OmniDocBench 1.5 得分 92.1。"
+    },
+    {
+      "title": "ViSNet-PIMA：用物理启发的多极聚合器建模长程相互作用，将生物分子从头计算误差降低一半以上",
+      "source": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/articles/s42256-026-01367-w",
+      "date": "2026-12-07",
+      "category": "research",
+      "summary": "《Nature Machine Intelligence》12 月 7 日发表论文，提出 ViSNet-PIMA，通过可学习的电荷与偶极类表征构建“物理启发多极聚合器”，弥补多数机器学习力场只建模局域相互作用的缺陷，从而准确刻画长程静电效应。该模型在 MD22 与 AIMD-Chig 基准上的能量和力预测优于当前最优力场，将 PIMA 模块接入其他力场可带来最高 59.5% 的性能提升。将其集成进 AI2BMD 系统后，在蛋白质折叠与解折叠等多种构象下把能量与力误差降低 50% 以上，使整分子从头计算更接近常规生化研究可用。"
+    },
+    {
+      "title": "OpenAI 申请驳回校园枪击案诉讼，法官拒绝封存 ChatGPT 对话",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "date": "2026-12-07",
+      "category": "policy",
+      "summary": "OpenAI 于 12 月 7 日请求联邦法院驳回与 Tumbler Ridge 校园枪击案相关的诉讼，主张公司没有像心理治疗师那样向执法部门预警的法律义务。此前法官 Corley 拒绝封存枪手与 ChatGPT 的对话记录，相关未删节文件已公开；案件核心是聊天机器人制造商是否对用户及潜在受害者负有注意义务。"
+    }
+  ]
+}
