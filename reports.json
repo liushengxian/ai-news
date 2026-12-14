@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-14",
   "reports": [
+    {
+      "date": "2026-12-14",
+      "title": "OpenAI 发布 GPT-6.3",
+      "count": 13
+    },
     {
       "date": "2026-12-09",
       "title": "三星 145 亿美元收购 Modexus",

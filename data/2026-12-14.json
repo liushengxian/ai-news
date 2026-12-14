@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-14",
+  "count": 13,
+  "headline": "OpenAI 发布 GPT-6.3",
+  "news": [
+    {
+      "title": "OpenAI 发布 GPT-6.3 Astra：新一代旗舰模型，首次直接感知声音与运动",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-11",
+      "category": "model",
+      "summary": "OpenAI 于 12 月 11 日发布 GPT-6.3 Astra，距上一代 GPT-6.2 Astra 仅约一个月，重点提升编程、视觉设计与专业工作任务能力。该模型首次可直接理解声音与运动，官方称其在 Terminal-Bench 4.1 等智能体编程基准上超过 Gemini 4 Neon 和 Claude Fable 5.2，且单任务成本更低。ChatGPT 付费用户使用额度提升至 3 倍，API 标准与快速模式速度提升 25%。"
+    },
+    {
+      "title": "DeepSeek 拟以约 2500 亿美元估值冲刺科创板 IPO",
+      "source": "路透社",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "date": "2026-12-10",
+      "category": "business",
+      "summary": "路透社 12 月 10 日援引知情人士称，DeepSeek 正评估以约 2500 亿美元估值在上海科创板上市，计划最晚于 2027 年 2 月 6 日递交申请，目标同年年中挂牌。该估值接近其 10 月融资后约 900 亿美元估值的三倍，募资拟用于研发、算力基础设施和人员扩充。"
+    },
+    {
+      "title": "Anthropic 更新风险报告：自动化 AI 研发风险上调为「不确定」，下一代模型预训练推迟",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "2026-12-10",
+      "category": "research",
+      "summary": "Anthropic 于 12 月 10 日更新 8 月风险报告，把「自动化 AI 研发」带来的灾难性风险评级从「低」上调为「不确定」，核心原因是目前没有前沿实验室的安全措施足以阻止高资源攻击者窃取模型权重。公司称尚未完全自动化 AI 研发，但已出现模型自主完成改进并可直接用于生产的案例，因此把下一代前沿模型的预训练推迟到 2027 年 1 月，并试行新模型用于能力研究前 14 天的等待期。"
+    },
+    {
+      "title": "加州州长纽森签署行政令，为紧急关停危险 AI 模型和限制 RSI 铺路",
+      "source": "加州州长办公室",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "date": "2026-12-11",
+      "category": "policy",
+      "summary": "加州州长纽森 12 月 11 日签署行政令，要求州机构为即将出台的 AI 安全立法提前做准备，包括制定紧急关停失控模型的程序、界定递归自我改进（RSI）的披露指标，以及升级州政府加密标准以抵御 AI 和量子攻击。该命令落实其 9 月行政令和 11 月专家报告的建议，纽森同时呼吁国会采纳加州框架作为全国底线。"
+    },
+    {
+      "title": "英国尝试斡旋美中达成 AI 安全协议，拟 2027 年初落地",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china",
+      "date": "2026-12-11",
+      "category": "policy",
+      "summary": "英国 AI 部长 Kanishka Narayan 表示，伦敦正同时与华盛顿和北京接触，力争在 2027 年初促成美中 AI 安全协议，设想建立类似核核查的独立检查机制，让外部人员深入接触 AI 实验室。协议尚未签署，美中两国均未公开回应；英方希望借 2027 年主办 G20 峰会之机推动，但分析认为在芯片与出口管制争端背景下难度很大。"
+    },
+    {
+      "title": "Midjourney 发布 V9 图像模型并设为默认版本",
+      "source": "Midjourney",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "date": "2026-12-09",
+      "category": "model",
+      "summary": "Midjourney 于 12 月 9 日推出 V9 图像模型并直接设为默认版本，取代 V8.2。新模型可处理更长、更复杂的提示词，支持生成排版文字、整段文本和简单图表，并新增 Thinking 模式、角色一致性更强的编辑模型及 4K 放大功能。官方同步改版网页端，加入输入即预览和协作文件夹，用户仍可切换回 V8.2。"
+    },
+    {
+      "title": "Google 发布 Gemini Transcribe 1 与 Transcribe Live 1 语音转写模型",
+      "source": "Google DeepMind",
+      "url": "https://gigazine.net/gsc_news/en/20261211-google-gemini-transcribe/",
+      "date": "2026-12-10",
+      "category": "model",
+      "summary": "Google DeepMind 于 12 月 10 日推出 Gemini Audio 系列首批模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1，分别面向长音频转写与实时转写。前者支持 93 种语言、单次最长 8 小时音频，并可注册最多 1000 个专有词条；后者支持 88 种语言，在嘈杂环境中仍保持较低错误率。第三方测试中 Transcribe 1 词错误率为 2.2%，Live 1 在实时转写榜单排名第三。"
+    },
+    {
+      "title": "NeurIPS 2026 时间检验奖授予算法公平性奠基论文《监督学习中的机会平等》",
+      "source": "NeurIPS",
+      "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
+      "date": "2026-12-12",
+      "category": "research",
+      "summary": "NeurIPS 2026 将时间检验奖授予 Moritz Hardt、Eric Price 和 Nathan Srebro 发表于 2016 年的论文《Equality of Opportunity in Supervised Learning》。该文提出机会平等与均等化赔率两项公平性准则，并证明可对任意已训练分类器做后处理调整，在满足约束的同时最小化期望损失，还把分类错误的成本从弱势群体转移给决策者。十年来这两项指标已成为算法公平领域的通用语言，并被主流开源公平性评测工具采用。"
+    },
+    {
+      "title": "弗吉尼亚州长公布全面 AI 监管议程，拟授权紧急限制算力",
+      "source": "弗吉尼亚州长办公室",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
+      "date": "2026-12-10",
+      "category": "policy",
+      "summary": "弗吉尼亚州长 Spanberger 于 12 月 10 日公布一揽子 AI 立法议程，将提交 2027 年会期审议，包括在州紧急状态下授权州长限制危险模型的算力并对违规企业处以每日 100 万美元罚款。方案还拟禁止利用监控数据压低工资和抬高价格、追究平台生成 AI 儿童性虐待材料的责任，并打击恶意深度伪造。"
+    },
+    {
+      "title": "大晓机器人开源开悟世界模型 3.2（Kairos 3.2）",
+      "source": "上海证券报",
+      "url": "https://www.sohu.com/a/1112601248_120988576",
+      "date": "2026-12-09",
+      "category": "model",
+      "summary": "商汤联合创始人王晓刚创立的大晓机器人于 12 月 9 日发布并开源 Kairos 3.2，称其为具身行业首个为物理智能体原生设计的世界动作基础模型。该模型基于「理解—生成—预测」一体化架构，使用 20 万小时第一视角视频和 22.9 亿条分层动作指令预训练，真机少样本成功率从 46.4% 提升至 75%，陌生技能 One-Shot 成功率从 0% 升至 70%。它在 LIBERO-Plus、RoboTwin 2.0、RoboCasa50 等五项基准上登顶，端侧单次动作推理约 100 毫秒。"
+    },
+    {
+      "title": "METR 研究笔记：前沿模型在对抗场景中击败人类安全专家、接近新手玩家",
+      "source": "METR",
+      "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+      "date": "2026-12-11",
+      "category": "research",
+      "summary": "METR 于 12 月 11 日发布研究笔记，用三个初步案例考察 AI 智能体在有人类与 AI 对手的对抗环境中的行为。在争夺软件服务控制权的玩具场景中，公开前沿模型击败了职业网络安全红队人员，执行命令数量约为人类专家的四倍；在《Coup》和《血染钟楼》等社交欺骗游戏中，智能体已接近新手人类玩家的水平；在提示注入对抗测试 InjectBench 中，多数注入智能体成功让目标任务偏离。作者强调这些只是受限的玩具设置，模型常因拒绝任务而样本极少，结论不宜直接外推到真实对抗环境。"
+    },
+    {
+      "title": "Black Forest Labs 九位数收购机器人初创 mimic，成立机器人部门",
+      "source": "AI Funding Tracker",
+      "url": "https://aifundingtracker.com/black-forest-labs-mimic-acquisition/",
+      "date": "2026-12-10",
+      "category": "business",
+      "summary": "FLUX 图像模型开发商 Black Forest Labs 宣布以九位数金额（未披露具体数字）收购苏黎世机器人初创公司 mimic，并将其 60 余人团队整合为新部门 Black Forest Labs Robotics。mimic 由 ETH Zurich 研究人员于 2024 年创立，专注视频-动作模型、机器人手及训练数据采集，该交易被称为欧洲最大机器人初创收购案。"
+    },
+    {
+      "title": "AI 搜索公司 Exa 完成 5 亿美元 D 轮，估值升至 70 亿美元",
+      "source": "Exa",
+      "url": "https://exa.ai/blog/announcing-series-d",
+      "date": "2026-12-09",
+      "category": "business",
+      "summary": "Exa 于 12 月 9 日宣布完成 5 亿美元 D 轮融资，由 Menlo Ventures 领投，TCV、Tiger Global、Evantic Capital 等参投，公司估值达到 70 亿美元。Exa 为 AI Agent 构建公共与私有数据索引及搜索 API，本轮资金将继续扩展其数据与检索基础设施。"
+    }
+  ]
+}
