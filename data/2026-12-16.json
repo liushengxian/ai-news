@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "count": 12,
+  "headline": "OpenAI 宣称证明 abc 猜想",
+  "news": [
+    {
+      "title": "OpenAI 连发数论预印本，宣称证明 abc 猜想与扩展黎曼猜想",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04079-8",
+      "date": "2026-12-14",
+      "category": "research",
+      "summary": "OpenAI 于 12 月 12 日在 GitHub 发布新一批预印本，宣称解决 abc 猜想、Vojta 猜想强形式及扩展版黎曼猜想等数论难题，并称这些结果与计算复杂性理论相互关联。Nature 报道称，截至 12 月 15 日已有部分结果获独立验证，有数学家形容其思路像是「外星天才」才会自主选择的方向。"
+    },
+    {
+      "title": "DeepSeek 发布 V4.1-Flash-1214：Agent 与电脑操作能力全面升级",
+      "source": "DeepSeek 官方文档",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "date": "2026-12-14",
+      "category": "model",
+      "summary": "12 月 14 日 DeepSeek 将 V4.1 Flash 迭代至 V4.1-Flash-1214，由英伟达 GPU 与昇腾 950DT 联合训练，网页端、App 与 API 同步切换，接口和价格保持不变。新版本通过并行工具调用大幅缩短端到端任务耗时，重点强化长程 Computer Use Agent 能力，可后台读屏并自主操作电脑，同时提升 3D 场景建模与算子编写等自训练相关能力，权重继续开源。"
+    },
+    {
+      "title": "Google DeepMind 展示 Gemini 4 科研案例：形式化验证三维量子存储并提升 AlphaFold 3 预测",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "date": "2026-12-15",
+      "category": "research",
+      "summary": "Google DeepMind 12 月 15 日公布 Gemini 4 与 Antigravity 智能体在多个科研场景的成果：斯坦福物理学家 Patrick Hayden 借此证明并用 Lean 4 形式化验证了三维被动量子存储的可行性。智能体还辅助将 15 个 CASP17 靶点的 AlphaFold 3 平均 TM-score 从 0.66 提升至 0.84，并设计、测试了 800 多个酶。"
+    },
+    {
+      "title": "英伟达暂停对华出口多款合规 AI 芯片",
+      "source": "路透社",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "date": "2026-12-15",
+      "category": "business",
+      "summary": "据路透社援引知情人士报道，英伟达已通知中国客户暂停发运四款符合美国出口规定的 AI 芯片，包括 L20、RTX Pro 5000、RTX Pro 5500 和 RTX Pro 6000D，并取消了 12 月的少量交付计划。公司未说明原因及恢复时间，消息公布后英伟达股价下跌约 2.7%。"
+    },
+    {
+      "title": "G20 峰会 AI 治理分歧：特朗普拒绝全球监管，习近平与欧洲领导人呼吁合作",
+      "source": "路透社",
+      "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/",
+      "date": "2026-12-15",
+      "category": "policy",
+      "summary": "在迈阿密 G20 峰会最后一天的 AI 专门会议上，美国总统特朗普表示美国「完全拒绝」任何限制或过度监管「超级智能」的全球主义机制，主张让创新者自我约束。习近平与法国、英国、芬兰等国领导人则呼吁加强国际合作、保持人类对 AI 的控制，英国首相伯纳姆计划在 2027 年曼彻斯特峰会前推动一项涵盖美中的全球 AI 安全协议。峰会凸显各方在是否建立有约束力的国际 AI 规则上仍存在明显分歧。"
+    },
+    {
+      "title": "Google 与 MIT 分析逾百万次科研 AI 交互：科学家平均每周省 8 小时",
+      "source": "Google / MIT FutureTech",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "date": "2026-12-15",
+      "category": "research",
+      "summary": "Google、Google DeepMind 与 MIT FutureTech 12 月 15 日发布《AI in Science: Early Insights》，基于逾 100 万次去标识化 Gemini 科研交互、18.5 万个 Antigravity 科研工作流及 1600 多名科学家的调查。研究发现近八成使用者每周平均节省约 8 小时，三分之二表示能研究此前认为不可行的问题，但瓶颈正转向假设验证与结果核查。"
+    },
+    {
+      "title": "Cloudflare 上线 Clef 2：57B 开源「决策模型」，输出概率而非文本",
+      "source": "Cloudflare",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "date": "2026-12-11",
+      "category": "model",
+      "summary": "12 月 11 日 Cloudflare 在 Workers AI 推出第二代开源权重决策模型 Clef 2，参数约 57B，基于 Qwen4 MoE 骨干、Apache-2.0 许可。它不生成文本，而是对最多 64 个带类型的问题返回答案与概率，可同时读取最多 32 张图片、支持 64K 上下文，定价为每百万输入 token 0.24 美元，面向分类、路由与风控等决策场景。"
+    },
+    {
+      "title": "美国两党参议员提出《前沿模型可见性法案》，拟赋予商务部紧急叫停权",
+      "source": "美国参议员 Jim Banks 办公室",
+      "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+      "date": "2026-12-14",
+      "category": "policy",
+      "summary": "美国参议员 Jim Banks 与 Andy Kim 提出跨党派《前沿模型可见性法案》，要求前沿闭源模型开发商定期向商务部报告模型的网络安全与国家安全能力、风险及事件响应情况，并在出现紧迫国家安全威胁时于 72 小时内通报。法案还授权商务部在书面认定并经司法审查后临时叫停相关模型部署，一般以 90 天为限，同时明确将开源权重模型排除在外。"
+    },
+    {
+      "title": "ClickHouse 完成 5 亿美元 E 轮融资，估值升至 250 亿美元",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "date": "2026-12-14",
+      "category": "business",
+      "summary": "AI 数据基础设施公司 ClickHouse 宣布完成 5 亿美元 E 轮融资，由高盛资产管理成长股权部门领投，估值达 250 亿美元，较今年 1 月 D 轮的 150 亿美元大幅提升。公司为 AI 智能体提供托管 Postgres、可观测性与安全服务，客户数已超 5000 家，包括 Meta、Tesla、Visa 等。"
+    },
+    {
+      "title": "贝恩：2026 年全球并购达 5.6 万亿美元，AI 相关交易 4660 亿美元",
+      "source": "Bain & Company",
+      "url": "https://www.prnewswire.com/news-releases/global-ma-on-track-for-5-6-trillion-in-2026-as-first-wave-of-ai-deals-arrivesbain--company-302964894.html",
+      "date": "2026-12-14",
+      "category": "business",
+      "summary": "贝恩公司 12 月 14 日发布报告称，2026 年全球并购交易额预计同比增长 16% 至 5.6 万亿美元，接近 2021 年历史峰值。AI 相关交易占战略并购金额的 14%，达 4660 亿美元，其中 57% 的交易数量、70% 的交易金额与 AI 基础设施相关；风投并购额更同比激增 143% 至 7530 亿美元，AI 占近四分之三。"
+    },
+    {
+      "title": "澳大利亚总理呼吁 AI 必须由人类控制，此前该国遭遇疑似 AI 相关网络攻击潮",
+      "source": "路透社",
+      "url": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/",
+      "date": "2026-12-13",
+      "category": "policy",
+      "summary": "澳大利亚总理阿尔巴尼斯在迈阿密 G20 期间与 OpenAI、Anthropic 和谷歌高管会面，强调「人类必须保持对 AI 的控制」，并要求 AI 企业成为网络攻击的解决方案而非助推器。此前约两周内，澳大利亚零售、银行、百货和邮政等至少 20 家企业和两个政府部门遭到网络事件冲击；澳政府还在寻求优先获取美国前沿模型用于网络防御。OpenAI 表示未发现其模型与所受审查的澳方事件有关，并将风险指向不受限制的开源模型。"
+    },
+    {
+      "title": "AI 智能体公司 All Purpose 融资 1.8 亿美元，估值超 10 亿美元",
+      "source": "华尔街日报",
+      "url": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834",
+      "date": "2026-12-15",
+      "category": "business",
+      "summary": "据《华尔街日报》报道，专注多 AI 智能体协同的初创公司 All Purpose 通过三轮早期融资共募资 1.8 亿美元，最新 A 轮由 NEA 领投，估值超过 10 亿美元。公司开发「自适应配置层」，帮助企业选择模型、分配任务并设定人工监督机制，资金将用于研究和企业部署。"
+    }
+  ]
+}

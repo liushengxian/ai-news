@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "reports": [
+    {
+      "date": "2026-12-16",
+      "title": "OpenAI 宣称证明 abc 猜想",
+      "count": 12
+    },
     {
       "date": "2026-12-14",
       "title": "OpenAI 发布 GPT-6.3",
