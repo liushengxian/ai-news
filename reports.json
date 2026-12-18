@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-18",
   "reports": [
+    {
+      "date": "2026-12-18",
+      "title": "Google 发布网络安全模型 Titanium",
+      "count": 13
+    },
     {
       "date": "2026-12-16",
       "title": "OpenAI 宣称证明 abc 猜想",

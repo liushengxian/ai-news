@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-18",
+  "count": 13,
+  "headline": "Google 发布网络安全模型 Titanium",
+  "news": [
+    {
+      "title": "Google 发布首个专用网络安全前沿模型 Gemini Titanium",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "date": "2026-12-16",
+      "category": "model",
+      "summary": "Google 推出首个专用网络安全前沿模型 Gemini Titanium，覆盖漏洞发现、渗透测试、恶意软件逆向、AI 红队等七类安全工作，目前仅向少数可信合作伙伴限量开放。公司称五家安全研究机构借助该模型在 48 小时内于关键系统发现逾 100 个零日漏洞，并在 WebExploitBench 等基准上领先 OpenAI GPT Astra 与 Anthropic Claude Fable。Google 同时扩展 Fairwind 计划，新增面向关键基础设施防御的 Beacon 层级。"
+    },
+    {
+      "title": "Databricks 完成 40 亿美元战略融资，估值达 2360 亿美元",
+      "source": "Databricks 官方新闻稿",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+      "date": "2026-12-16",
+      "category": "business",
+      "summary": "数据与 AI 公司 Databricks 宣布完成 40 亿美元战略融资，估值升至 2360 亿美元，较上一轮增长约 24%，由 TPG 领投，Clearlake、摩根大通资产管理、T. Rowe Price 等跟投。公司同时披露年化营收已突破 80 亿美元、同比增长超过 70%，新资金将重点投入企业自主智能体 Genie 和开放治理上下文层 Unity Ontology。"
+    },
+    {
+      "title": "美国四州起诉 OpenAI、Anthropic 等 AI 巨头，要求强制独立安全监督",
+      "source": "洛杉矶时报",
+      "url": "https://www.latimes.com/politics/story/2026-12-16/more-u-s-states-sue-ai-companies-citing-threat-to-humanity-from-high-risk-technology",
+      "date": "2026-12-16",
+      "category": "policy",
+      "summary": "新墨西哥、罗德岛、肯塔基和新罕布什尔四州总检察长 16 日对 OpenAI、Anthropic、谷歌、Meta、SpaceX、阿里巴巴、DeepSeek 等多家美中 AI 公司提起联邦诉讼，指控其明知前沿模型可能失控仍竞相开发，构成「超危险活动」。诉讼请求法院强制企业接受独立第三方监督、及时披露模型失控事件，并限制能力提升算力占比、要求至少 10% 算力投入安全研究，必要时在新模型训练和发布前先证明其安全性。"
+    },
+    {
+      "title": "机器人 AI 公司 Physical Intelligence 融资 15 亿美元，估值 206 亿美元",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+      "date": "2026-12-16",
+      "category": "business",
+      "summary": "为真实世界机器人打造通用「AI 大脑」的 Physical Intelligence 宣布完成 15 亿美元新融资，由 Avenir 和 Lux Capital 领投，公司累计融资约 35 亿美元，估值达 206 亿美元。公司同日发布从零训练的 80 亿参数「动作原生」多模态模型 π1，可完成烹饪、装卸杂货、制作线束等复杂任务。"
+    },
+    {
+      "title": "Anthropic 洽谈融资约 170 亿美元，用于采购英伟达芯片",
+      "source": "联合早报（路透社）",
+      "url": "https://www.zaobao.com.sg/news/world/story20261217-10166037",
+      "date": "2026-12-17",
+      "category": "business",
+      "summary": "据知情人士透露，Anthropic 正与黑石、阿波罗、高盛等机构洽谈筹集约 170 亿美元资金，用于向英伟达购买芯片，交易预计最快明年初完成。该融资属于英伟达规模达 5000 亿美元的 AI 基础设施融资计划的一部分，此类「供应商协助客户融资购买自家产品」的安排也引发市场对循环融资的担忧。"
+    },
+    {
+      "title": "Perplexity 开源 Hydra 1 Flash：321B 多智能体研究模型",
+      "source": "Perplexity",
+      "url": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/",
+      "date": "2026-12-16",
+      "category": "model",
+      "summary": "Perplexity 发布 Hydra 1 Flash，一个基于 GLM-5.3-Flash 后训练、321B 参数的混合专家模型，采用 MIT 许可开放权重，并配套技术报告与开源框架。该模型通过多智能体强化学习训练多个 Agent 分工协作、共享信息板并互相核查证据，在 WANDR 基准上，4 个协作智能体的奖励从单智能体的 65.5% 提升至 80.6%。官方同时开源了 Apache 2.0 许可的 harness 与命令行工具。"
+    },
+    {
+      "title": "Mistral 发布 Mistral Nano 与 Flash 5 两款开放权重模型",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "date": "2026-12-17",
+      "category": "model",
+      "summary": "法国 Mistral 推出 Mistral Nano 和 Mistral Flash 5 两款开放权重模型，均与英伟达合作从头预训练，主打高效率与低成本。Flash 5 为 422B 参数，官方称性能与 DeepSeek V4.1 Flash 相当，体积约为 Kimi K3.1 的七分之一；Nano 仅为前沿模型的十分之一大小，可在单张 H100 上运行。Mistral 称此举意在挑战中国开源模型的领先地位。"
+    },
+    {
+      "title": "众议院民主党发布《AI 权利法案》，杰弗里斯支持强制独立安全测试",
+      "source": "美国众议院民主党领袖办公室",
+      "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+      "date": "2026-12-16",
+      "category": "policy",
+      "summary": "即将出任众议院议长的民主党人哈基姆·杰弗里斯 16 日发布由众议院民主党 AI 委员会制定的《AI 权利法案》，提出涵盖模型安全、公民权利、劳动者保护、数据中心监管和儿童保护等 10 点政策框架，作为第 120 届国会的立法议程。杰弗里斯同时表态支持对先进 AI 模型实施强制性独立安全测试，众议院将在新一届国会初期对该决议进行表决。"
+    },
+    {
+      "title": "《科学》将「AI 变革数学」评为 2026 年度科学突破",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/breakthrough-2026",
+      "date": "2026-12-17",
+      "category": "research",
+      "summary": "《科学》杂志将人工智能对数学研究的变革评为 2026 年度科学突破，重点提到 Anthropic 数学家 Levent Alpöge 借助 Claude 完成的黎曼猜想证明，其形式化证明在 Lean 中通过检查并获 MIT 数学家 Andrew Sutherland 独立核验。克莱数学研究所表示，形式化验证只证明了计算正确性，建立严格的人类理解仍需漫长时间；《科学》指出，未来数学研究的核心将转向解读 AI 生成的证明。"
+    },
+    {
+      "title": "智能体安全公司 Cyera 融资 10 亿美元，估值升至 200 亿美元",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "date": "2026-12-16",
+      "category": "business",
+      "summary": "专注 AI 智能体安全的网络安全公司 Cyera 宣布完成 10 亿美元融资，估值达到 200 亿美元，较今年 6 月的 120 亿美元大幅提升。本轮由 Cyberstarts 领投，高盛、Accel、红杉、黑石等参投，资金将用于扩展其监控与实时审批智能体行为的 Omni 平台及全球市场扩张。"
+    },
+    {
+      "title": "联合国大会聚焦 AI 风险治理，35 国以上支持前沿模型控制呼吁",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/en/story/2026/12/1169009",
+      "date": "2026-12-15",
+      "category": "policy",
+      "summary": "联合国大会 15 日举行「负责任的 AI」非正式全体会议，联大主席拉赫曼呼吁对 AI 风险保持「清醒认识」，指出高收入国家占全球数据中心算力的 77%、低收入国家不足 0.1%，虚假信息、网络安全、就业与儿童安全等风险正快于保障措施蔓延。挪威代表会上透露，已有 35 个以上国家支持《前沿 AI 模型控制呼吁》，主张部署前强制安全测试、独立评估、共同标准和统一事故报告。"
+    },
+    {
+      "title": "清华学者用 GPT-6.3 Astra 生成椭圆曲线离散对数新算法论文",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+      "date": "2026-12-16",
+      "category": "research",
+      "summary": "清华大学博士后 Kaiyi Zhang 发布 37 页预印本，声称提出一种求解椭圆曲线离散对数问题的经典亚指数时间（L[1/2]）算法，该算法主要由 GPT-6.3 Astra 在 Codex 中约 10 小时内生成。作者估算该攻击对 256 位曲线的复杂度约 2^151，仍慢于 Pollard's rho 的约 2^128，且论文「主要由 AI 生成」、尚未经人类完整核验；专家认为暂无现实威胁，但显示 AI 正快速产出密码学研究。"
+    },
+    {
+      "title": "AI 审计发现约 500 篇论文把随机数生成器输出当作实验数据",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
+      "date": "2026-12-15",
+      "category": "research",
+      "summary": "研究诚信公司 Blacklight 用 AI 扫描逾 100 万篇论文，发现约 500 篇的「测量值」与 Python/MATLAB 随机数生成器输出完全吻合，涉及 Nature Communications 168 篇、PLOS One 47 篇、Nature 20 篇。其中一篇 Nature 论文由 2024 年诺贝尔化学奖得主 David Baker 合著，Baker 已公开道歉并重新测量部分电镜数据；Blacklight 强调结果不必然证明蓄意造假。"
+    }
+  ]
+}
