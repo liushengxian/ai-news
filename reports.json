@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-21",
   "reports": [
+    {
+      "date": "2026-12-21",
+      "title": "OpenAI 证明 BSD 猜想秩命题",
+      "count": 12
+    },
     {
       "date": "2026-12-18",
       "title": "Google 发布网络安全模型 Titanium",
