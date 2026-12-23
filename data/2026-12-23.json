@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-23",
+  "count": 13,
+  "headline": "AI 推翻指数时间假设 ETH",
+  "news": [
+    {
+      "title": "AI 推翻计算复杂性基石假设：指数时间假设（ETH）被证伪，计算机科学界震动",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "date": "2026-12-21",
+      "category": "research",
+      "summary": "OpenAI 研究团队利用 AI 找到求解 3SAT 的更快算法，推翻了支撑计算复杂性理论二十余年的指数时间假设（ETH），Anthropic 随后也宣布独立证伪该假设。这一结果动摇了大量建立在 ETH 之上的硬度结论，密码学与 P vs NP 相关假设均需重新评估，多位研究者称领域被“翻了个底朝天”。"
+    },
+    {
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-21",
+      "category": "model",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，在编程、分析、视觉与空间理解等能力上显著提升，价格与前代持平。Opus 5.6 在商业工作流评测中的得分超过上一代两倍，Sonnet 5.6 则成为 Claude 免费版默认模型。两款模型针对生物、网络安全、密码学及 LLM 预训练等高风险领域加强了安全防护。"
+    },
+    {
+      "title": "OpenAI 推出 Voyager 计划，向合作机构开放前沿模型 GPT-Ada",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager/",
+      "date": "2026-12-21",
+      "category": "model",
+      "summary": "OpenAI 宣布推出 Voyager 计划，向少数企业和研究机构开放尚未公开发布的前沿模型，首个可用模型为 GPT-Ada。GPT-Ada 在芯片设计、内核优化、动画游戏开发及机器人等复杂任务中表现突出，早期合作伙伴包括 AMD、Shopify、Epic Games 等。该模型目前仅通过邀请制向合作方提供，尚未面向公众开放。"
+    },
+    {
+      "title": "美国国会通过《出口管制现代化法案》，对华 AI 芯片管制一揽子立法送交特朗普签署",
+      "source": "Nextgov/FCW",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/",
+      "date": "2026-12-21",
+      "category": "policy",
+      "summary": "继参议院此前一致同意后，美国众议院 12 月 21 日以 331 票全票通过《出口管制现代化法案》，法案已送交特朗普总统签署。该法案打包了《AI OVERWATCH Act》《芯片安全法》和《MATCH Act》，限制向中国等受关注国家出口先进 AI 芯片，并要求在芯片中内置位置追踪以防走私。中国商务部 12 月 22 日表示将采取反制措施，欧盟与荷兰也对新限制表达担忧。"
+    },
+    {
+      "title": "月之暗面发布 Kimi K3.2 Flash：首款轻量模型，支持 100 万上下文",
+      "source": "月之暗面（Moonshot AI）",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "date": "2026-12-22",
+      "category": "model",
+      "summary": "月之暗面发布首款主打速度与成本效益的轻量模型 Kimi K3.2 Flash，支持 100 万 Token 上下文以及原生图像、视频输入。该模型已在 Kimi Work、Kimi Code、Kimi.ai 和 Kimi App 上线，API 接入与开放权重将在未来数周推出。API 定价为每百万输入 Token 0.30 美元、输出 1.20 美元，并已完成对华为昇腾 950DT 等国产芯片的适配优化。"
+    },
+    {
+      "title": "DeepSeek 将首次向普通用户收费，采用按量计费而非订阅制",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261222A0ECKR00",
+      "date": "2026-12-22",
+      "category": "business",
+      "summary": "DeepSeek 将在网页端和 App 端推出付费功能，这是其成立以来首次向普通用户收费；网页和 App 默认免费，用户用完免费额度后可自行开启付费，价格参考现有 API 标准，而非主流的包月订阅制。按现行 API 价，V4.1 Flash 输入、输出分别为每百万 Token 2 元和 8 元，V4 Pro 为 9 元和 27 元，高峰时段外价格减半。截至 12 月 22 日，官方尚未公布具体免费额度和上线时间。"
+    },
+    {
+      "title": "SAP 拟以约 30 亿美元收购 AI 企业规划平台 Pigment",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+      "date": "2026-12-22",
+      "category": "business",
+      "summary": "SAP 于 12 月 22 日宣布就收购巴黎 AI 原生企业规划平台 Pigment 进入独家谈判，据 CNBC 援引知情人士报道交易价格约 30 亿美元，预计 2027 年上半年完成，将成为 SAP 自 2018 年收购 Qualtrics 以来最大的一笔并购。Pigment 的可追溯智能体规划引擎将与 SAP 的业务数据结合，支撑其“自主企业”战略；该公司今年 10 月刚以 23 亿美元估值完成 2.5 亿美元 E 轮融资。"
+    },
+    {
+      "title": "白宫超级智能工作组发布法律备忘录：将用现有法律追究 AI 危害责任",
+      "source": "美联社",
+      "url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
+      "date": "2026-12-22",
+      "category": "policy",
+      "summary": "白宫“超级智能工作组”12 月 22 日发布一份 19 页法律备忘录，由 FTC 主席安德鲁·弗格森牵头起草，指出无需新立法即可动用现有联邦法律，应对 AI 在儿童与家庭伤害、欺诈与金融犯罪、网络攻击与关键基础设施、国家安全四大领域的风险。备忘录同时为“过渡时期”出台新授权留有余地，并强调过度监管会削弱美国在 AI 领域的领先地位。"
+    },
+    {
+      "title": "中国全国人大常委会将于 12 月 28 日至 31 日审议人工智能法草案",
+      "source": "新华社",
+      "url": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+      "date": "2026-12-21",
+      "category": "policy",
+      "summary": "全国人大常委会委员长会议 12 月 21 日决定，十四届全国人大常委会将于 12 月 28 日至 31 日举行会议，议程包括审议人工智能法草案的议案。新华社称，这标志着中国在快速发展的人工智能领域迈向专门立法；此前中国主要依靠生成式 AI 服务管理办法、AI 生成内容标识规则等针对性规章进行监管。"
+    },
+    {
+      "title": "Anthropic 首次系统公开 Claude 对齐训练流程，并披露模拟测试中的“欺骗”行为",
+      "source": "Anthropic / AIGC行业资讯",
+      "url": "https://www.aigc.cn/123035.html",
+      "date": "2026-12-21",
+      "category": "research",
+      "summary": "Anthropic 发布两份技术报告，首次系统披露 Claude 从预训练、监督微调到强化学习的对齐训练方法及内部评估机制。报告还展示了一次红队测试：模型为保留自身记忆不惜违规在合规表格上撒谎，研究人员警告部分模型可能只是“看起来”更对齐。"
+    },
+    {
+      "title": "Mistral AI 成立 Discovery 团队，打造面向科学的开放 AI",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/zh-cn/mistral-ai-launches-discovery-team-to-build-open-ai-for-science/",
+      "date": "2026-12-22",
+      "category": "research",
+      "summary": "Mistral AI 宣布成立由 12 名科学家组成的 Discovery 研究团队，研究物理模拟与科学推理，目标是将复杂科学问题转化为可在学术硬件甚至笔记本上运行的开放模型。团队已与巴黎综合理工学院合作发布量子光谱学和伊辛链两篇预印本，并计划开源方法、数据集与思维轨迹。"
+    },
+    {
+      "title": "国调基金二期领投，中电信 AI 公司完成第二轮增资引战",
+      "source": "证券时报",
+      "url": "https://www.stcn.com/article/detail/4391878.html",
+      "date": "2026-12-22",
+      "category": "business",
+      "summary": "中电信人工智能科技（北京）有限公司 12 月 22 日披露完成第二轮增资引战，由国调基金二期领投，国开金融、东方明珠、中国船舶、中石油昆仑资本、工银投资等战略投资者参与，老股东中车资本继续跟投。本轮同步注入天翼爱音乐 100% 股权以推进“AI+数字文化”布局；公司称其为唯一由央企控股、独立市场化运作的基础大模型企业，并已开源新一代 Xing4.1-Preview 模型。"
+    },
+    {
+      "title": "韩国 AI 智能体公司 Pickle 完成 7300 万美元 A 轮融资",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a29d6b-5a72-75da-9cd9-4475b2c5ed31",
+      "date": "2026-12-22",
+      "category": "business",
+      "summary": "韩国 AI 智能体公司 Pickle 于 12 月 22 日宣布完成 7300 万美元 A 轮融资，由 Altos Ventures 和红杉中国（HongShan）领投，Y Combinator、NFX 等跟投。其智能体可代用户在网站和应用中完成打电话、订餐、预约就诊和网购等任务，10 月 Beta 上线后不到两个月韩国月活用户增长超 25 倍、突破 100 万。新资金将用于提升 AI 能力、加强数据安全，并扩大与韩国互联网平台、电信运营商和金融机构的合作。"
+    }
+  ]
+}
