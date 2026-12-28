@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-28",
+  "count": 11,
+  "headline": "OpenAI 称证毕完整 BSD 猜想",
+  "news": [
+    {
+      "title": "OpenAI 宣称证明完整 Birch–Swinnerton-Dyer 猜想，8 篇论文共 2478 页",
+      "source": "OpenAI",
+      "url": "https://github.com/openai/math",
+      "date": "2026-12-27",
+      "category": "research",
+      "summary": "12 月 27 日 OpenAI 更新其数学仓库，公布 8 篇合计约 2478 页的论文（标注日期 12 月 25 日），声称证明了完整的 Birch–Swinnerton-Dyer 猜想（强形式），是对一周前仅解决百万美元悬赏“秩命题”结果的重大推进。证明引入被称为“算术张量几何/合成算术上同调”的新理论，并附带约 400 万行 Lean 形式化证明；MIT 数学家 Andrew Sutherland 的独立验证仍在进行，截至 12 月 27 日 88 项检查通过 70 项、无一失败。"
+    },
+    {
+      "title": "特朗普拒签《2026年出口管制现代化法案》 法案将不经签署自行生效",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill",
+      "date": "2026-12-27",
+      "category": "policy",
+      "summary": "继参众两院一致通过后，特朗普 12 月 27 日表示不会签署《2026 年出口管制现代化法案》，但也不行使否决权，法案将不经签署自行成为法律。该法案旨在进一步限制美国企业向中国等对手出口最先进 AI 芯片，并要求建立芯片定位追踪机制以防走私。特朗普称法案“不必要”且会损害美中关系，此前他曾表态将签署该法案。"
+    },
+    {
+      "title": "中国首部人工智能法草案提请全国人大常委会首次审议",
+      "source": "财新网",
+      "url": "https://china.caixin.com/2026-12-21/102517558.html",
+      "date": "2026-12-28",
+      "category": "policy",
+      "summary": "新进展：十四届全国人大常委会第二十六次会议 12 月 28 日在北京开幕，国务院提请审议的人工智能法草案正式进入首次审议，标志着中国人工智能专项立法从议程公布迈出实质性步伐。根据《立法法》，法律案一般须经三次常委会会议审议后再交付表决。此前中国已出台多部 AI 相关规范性文件，但尚无统一的专门立法。"
+    },
+    {
+      "title": "蚂蚁集团 inclusionAI 开源多模态模型 Ling-3.3-flash，原生支持 100 万 token 上下文",
+      "source": "inclusionAI（蚂蚁集团）",
+      "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+      "date": "2026-12-26",
+      "category": "model",
+      "summary": "蚂蚁集团 inclusionAI 于 12 月 26 日正式发布并开源多模态 MoE 模型 Ling-3.3-flash，总参数 560B、激活 25B，原生支持 100 万 token 上下文，采用 MIT 许可。相较上一代，Artificial Analysis 智能指数从 30 升至 41，Terminal-Bench 4.1 任务完成率由 35.4% 提升至 61.1%，幻觉率相对下降 40%。模型已在 Hugging Face 与 ModelScope 上线，主要面向长程智能体与办公自动化任务。"
+    },
+    {
+      "title": "软银暂停 SB Energy 上市计划，5000 亿美元俄亥俄 AI 数据中心项目融资承压",
+      "source": "Bloomberg（经 Yahoo Finance 转载）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html",
+      "date": "2026-12-25",
+      "category": "business",
+      "summary": "彭博报道称，软银集团已暂缓旗下数据中心子公司 SB Energy 的 IPO，这项原计划约 50 亿至 70 亿美元的股权融资被搁置。SB Energy 负责为 OpenAI 在俄亥俄州建设 8 吉瓦、总投资约 5000 亿美元的 AI 数据中心园区，上市推迟令该项目的资金来源出现缺口，引发市场对 AI 基础设施巨额投入如何闭环的担忧。"
+    },
+    {
+      "title": "S&P Global：AI 推动 2026 年全球 VC 超级融资轮创纪录 4102.4 亿美元",
+      "source": "S&P Global Market Intelligence",
+      "url": "https://www.irishsun.com/news/279526181/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global",
+      "date": "2026-12-27",
+      "category": "business",
+      "summary": "标普全球市场情报统计显示，截至 2026 年 11 月 30 日，全球 10 亿美元以上超级融资轮共 82 笔、总额 4102.4 亿美元，较 2025 年的约 1791 亿美元翻倍以上，AI 是核心驱动力。其中 100 亿美元以上的超大交易有 6 笔、合计 2408.1 亿美元，OpenAI 与 Anthropic 等头部 AI 公司领衔，资金集中度进一步上升。"
+    },
+    {
+      "title": "Google DeepMind 发布 MultiVerse 工具使用基准：最强智能体成功率仅 70%",
+      "source": "Google DeepMind",
+      "url": "https://github.com/google-deepmind/MultiVerse",
+      "date": "2026-12-25",
+      "category": "research",
+      "summary": "12 月 25 日 Google DeepMind 联合 Google、MLCommons、UCL 和特拉维夫大学发布 MultiVerse 基准，在 35 个模拟真实服务（Gmail、Slack、WhatsApp 等去品牌复刻）的沙盒中设置 809 个可调用工具，公开 396 个验证任务。测试 12 个模型与 5 种 harness 后，最佳组合 GPT-6 Astra 配 OpenHands 平均成功率仅 70.0%，最强开源组合 Kimi K3 配 OpenClaw 为 52.4%；且 29.5% 的多轮尝试从未向用户询问只有用户才知道的信息，显示智能体在真实任务委托上仍不可靠。"
+    },
+    {
+      "title": "研究者借助 GPT-6.3 Astra 在宜居带发现系外行星候选体",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/OpenAI-model-helps-a-researcher-discover-a-potential-exoplanet-in-its-star-s-habitable-zone.1488892.0.html",
+      "date": "2026-12-26",
+      "category": "research",
+      "summary": "12 月 26 日报道，研究员 Emmett Bicker 使用 OpenAI 的 GPT-6.3 Astra 分析 TESS 卫星 2018–2025 年的公开观测数据，在恒星 TIC 38515255 的光变曲线中发现周期性亮度下降，疑似一颗半径约为地球 1.36–1.37 倍、公转周期 142.79 天的系外行星。该候选体位于距地球约 196 光年的橙矮星宜居带内，若获确认可能有液态水；下一次凌星预计在 2027 年 3 月 18 日，可用 Gemini South 或哈勃望远镜进一步观测。"
+    },
+    {
+      "title": "“AI教父”辛顿警告AI失控风险 呼吁FDA式严格监管",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "date": "2026-12-27",
+      "category": "policy",
+      "summary": "诺贝尔奖得主、被称为“AI教父”的杰弗里·辛顿 12 月 27 日在 ABC《This Week》节目中警告，若不能妥善控制 AI 风险，人类可能面临网络攻击、AI 设计生物病毒、大规模失业甚至被超级智能取代的“黯淡未来”。他呼吁参照美国 FDA 对药品的审批方式监管 AI，要求企业证明产品利大于弊后再投放市场；同场参议员桑德斯呼吁暂停先进 AI 开发并禁止超级智能。"
+    },
+    {
+      "title": "印度就AI监管框架启动全国征询 聚焦AI代理法律责任",
+      "source": "印度电子与信息技术部（MeitY）",
+      "url": "https://af.net/realtime/india-opens-consultation-on-ai-agent-liability-and-regulatory-rules/",
+      "date": "2026-12-24",
+      "category": "policy",
+      "summary": "印度电子与信息技术部 12 月 24 日发布《印度人工智能监管框架》咨询文件，公开征求意见至 2027 年 1 月 31 日。文件就是否制定专门 AI 立法、修订现行法律或采取行业分治等模式征求看法，重点探讨自主 AI 代理执行支付、共享个人数据或代为作出同意时的法律责任划分，并考虑代理可验证数字身份、用户可撤销授权和重大决策人工确认等保障措施。"
+    },
+    {
+      "title": "星拓微电子完成近 20 亿元 Pre-IPO 轮融资，冲刺 A 股上市",
+      "source": "成都发布 / 36氪",
+      "url": "https://www.sohu.com/a/1118878974_121106884",
+      "date": "2026-12-23",
+      "category": "business",
+      "summary": "成都互联芯片企业星拓微电子完成近 20 亿元 Pre-IPO 轮融资，创下 2026 年成都硬科技企业已披露单笔股权融资的最大规模，募资将用于新一代高速互联芯片研发迭代与规模化量产。其 PCIe 接口、内存接口和高端时钟芯片面向数据中心与 AI 算力基础设施，公司已聘请中金公司筹备 A 股上市。"
+    }
+  ]
+}

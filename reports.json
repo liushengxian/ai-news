@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-28",
   "reports": [
+    {
+      "date": "2026-12-28",
+      "title": "OpenAI 称证毕完整 BSD 猜想",
+      "count": 11
+    },
     {
       "date": "2026-12-25",
       "title": "AI 产出 222 篇密码学论文",
