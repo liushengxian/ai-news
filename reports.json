@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-30",
   "reports": [
+    {
+      "date": "2026-12-30",
+      "title": "OpenAI 拟对外出售自研芯片",
+      "count": 9
+    },
     {
       "date": "2026-12-28",
       "title": "OpenAI 称证毕完整 BSD 猜想",
