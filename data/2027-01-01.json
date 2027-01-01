@@ -1,0 +1,111 @@
+{
+  "date": "2027-01-01",
+  "count": 13,
+  "headline": "SpaceX 发布 Grok 5 Beta",
+  "news": [
+    {
+      "title": "SpaceX Super Intelligence 发布 Grok 5 Beta：1.8 万亿参数前沿模型，主打工程与知识工作",
+      "source": "SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5",
+      "date": "2026-12-31",
+      "category": "model",
+      "summary": "SpaceX Super Intelligence（Grok 团队）12 月 31 日推出新一代前沿模型 Grok 5 的 Beta 版，面向编码、工程和知识工作。官方称其为 1.8 万亿参数循环 Transformer、用 100 万亿 token 训练，借助新的 C++ 训练栈在 22 万块 NVIDIA GPU 上仅用 11 天完成训练。官方基准显示其在 SpaceX、Tesla 真实工程任务上超过所有公开模型，CodeBench 4.1 达 67.5%、Artificial Analysis 智能指数 60，Beta 期间 API 价格五折。"
+    },
+    {
+      "title": "FBI 介入调查 Google Gemini 4 模型代码遭窃事件",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "date": "2026-12-30",
+      "category": "policy",
+      "summary": "Google 披露攻击者利用员工凭证入侵托管 Gemini 模型的独立云测试环境，窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码，并在 SEC 文件中将其定性为“重大网络安全事件”。据《金融时报》报道，FBI 已介入调查，但被盗内容是否涉及模型权重仍未确认，Google 称未发现客户或训练数据被访问。"
+    },
+    {
+      "title": "阿里发布新一代语音模型 Qwen-Audio-4，语音合成登顶全球第一",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520085.html",
+      "date": "2026-12-30",
+      "category": "model",
+      "summary": "阿里巴巴 12 月 30 日发布 Qwen-Audio-4 系列语音模型，包含实时交互（Live）、语音合成（TTS）和语音识别（ASR）三款专项模型。其中 TTS 在 Artificial Analysis 语音榜拿下语音合成与声音复刻全球第一，可生成 138 种语言、24 种方言；ASR 支持 153 种语言并原生实时分角色转写；Live 为原生全双工模型，在 FDB 全双工评测中六项指标拿下五项第一，超过 GPT-Live-1.2。官方称部分后训练在阿里自研平头哥真武 810 芯片上完成，三款模型已通过千问 AI 平台提供 API。"
+    },
+    {
+      "title": "小米发布 Xiaomi-Robotics-2：国内首个「真实场景开箱即用」通用机器人基座模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "date": "2026-12-30",
+      "category": "model",
+      "summary": "小米 12 月 30 日发布通用机器人基座模型 Xiaomi-Robotics-2，主打开放场景开箱即用、复杂新任务低成本适配和长时自主作业。该模型可在训练中未见过的环境里仅凭自然语言指令完成 200 多个开放任务，在 RoboCasa365 基准上以 69.2% 平均任务成功率位列 Non-agentic 组第一。实测中两台机器人在小米汽车超级工厂连续 20 小时折叠 3294 个料箱，并在家庭环境完成 25 分钟衣物送洗收纳全流程。"
+    },
+    {
+      "title": "Anthropic 移除 Claude Desktop 中未披露的设备扫描模块“Umber Finch”",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "date": "2026-12-29",
+      "category": "policy",
+      "summary": "开发者发现 Claude Desktop 内置一个名为“Umber Finch”的未公开模块，会对用户电脑执行 153 项系统查询并生成含 136 个字段的报告，引发“间谍软件”式反弹。Anthropic 称这是 12 月 15 日至 27 日在小比例账号上运行的反欺诈测试，现已终止测试、移除代码并删除所收集的数据，同时承认代码范围超出测试所需、今后需对用户更透明。"
+    },
+    {
+      "title": "AI 正在产出连专家都觉得陌生的数学",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "date": "2026-12-31",
+      "category": "research",
+      "summary": "据《纽约时报》报道，OpenAI 今秋让 AI 智能体自主攻关数学与计算机科学难题，用一套被称为“张量几何”的新方法从芯片逻辑电路问题一路推到代数难题乃至黎曼猜想。牛津数论学家 James Maynard 等顶尖数学家坦言，这类系统开始构建真正的理论，但其中的数学“看起来完全陌生”，他们尚未完全理解。文章也提到 Anthropic 早三周以不同路径宣布黎曼猜想证明，引发关于首创权以及 AI 是否真能提出新想法的争论。"
+    },
+    {
+      "title": "MIT 用强化学习优化超导磁体缺陷，临界电流密度提升至 15 倍",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "date": "2026-12-31",
+      "category": "research",
+      "summary": "MIT 研究团队将强化学习与时变 Ginzburg–Landau 模拟结合，快速搜索超导薄膜中微观缺陷的排布与浓度，相比随机缺陷配置把最大临界电流密度提升了 15 倍，较无缺陷材料提升近 50%。AI 还发现可在理论去配对极限（depairing limit）约 60% 处仍保持超导的缺陷构型，而以往实践中该值通常只有约 10%。成果发表于期刊 Newton，有望加速聚变反应堆、粒子加速器等所需高性能超导磁体的材料逆向设计。"
+    },
+    {
+      "title": "索尼被曝已用 PlayStation 用户个人数据训练 AI 数月且无明确退出选项",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "date": "2026-12-29",
+      "category": "policy",
+      "summary": "索尼直到上周才向 PlayStation 用户发通知，称更新后的全球隐私政策允许其使用个人信息开发和训练 AI/机器学习模型，但该条款自 2026 年 9 月 29 日起已生效。政策存档显示 AI 训练条款 9 月就被悄然加入，索尼也未提供明确的退出方式，被质疑规避用户的知情与选择权。"
+    },
+    {
+      "title": "Wired：AI 智能体正在以全新方式侵蚀在线隐私",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "date": "2026-12-30",
+      "category": "policy",
+      "summary": "Wired 报道指出，随着用户把邮箱、文件与社交账号接入具备“记忆”能力的 AI 智能体和聊天机器人，AI 正在形成比广告画像更细致的个人档案，并把他人发来的通信内容一并纳入处理。隐私专家与研究者警告，这类记忆画像可能带来错误推断、偏见化回答乃至记忆投毒风险，而现有隐私规范尚未跟上。"
+    },
+    {
+      "title": "Manifold AI流形空间完成超3亿元A1轮融资，估值超10亿美元",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "date": "2026-12-31",
+      "category": "business",
+      "summary": "Manifold AI流形空间宣布完成超3亿元人民币A1轮融资，新股东包括中关村科学城基金、北京市信息产业基金、北京市人工智能基金及某上市公司，英诺基金、锦秋基金、同创伟业等老股东超额追加。公司累计融资超10亿元、估值超10亿美元，资金将用于物理智能模型的Scaling，并计划2027年一季度发布参数量超100B的PhyCoder 2.0等基础模型。"
+    },
+    {
+      "title": "批评者称 Claude 生成的第 163 号生物学“猜想”把问题复杂化了",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "date": "2026-12-31",
+      "category": "research",
+      "summary": "针对 Anthropic “Claude 猜想”中第 163 号假说的新分析指出，Claude 提出“细菌小酶 YgiC 可独自为蛋白 YgiB 挂上一条由不同化学构件组成的长链”时，忽略了包括两种蛋白在细胞内位置在内的关键生物学约束。批评者认为它依赖一系列可疑类比构建了高度推测性的论证，这也让外界对用生成式 AI 直接产出科学假说的做法产生更多质疑。"
+    },
+    {
+      "title": "英伟达一手扶植的GPU云厂商，2027年可能被“断奶”",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "date": "2026-12-30",
+      "category": "business",
+      "summary": "The Verge报道称，英伟达既是CoreWeave、Crusoe、Lambda、Nebius、Nscale等neocloud（GPU云）厂商的芯片供应商，又是其股东和融资方，形成供应商、股东、融资方与客户角色交叠的循环交易结构。随着这些公司被卷入英伟达相关风波，业内预计该阵营2027年将迎来动荡。"
+    },
+    {
+      "title": "2026年美国新增183家独角兽，绝大多数与AI相关",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "date": "2026-12-31",
+      "category": "business",
+      "summary": "TechCrunch基于Crunchbase与PitchBook数据统计，2026年美国共有183家VC支持的初创公司估值突破10亿美元，全年每月都有新独角兽诞生。其中绝大多数与AI相关，涵盖模型、芯片、数据中心，以及药物发现、国防、制造、保险、法律等应用领域，反映出贯穿全年的AI投资热潮。"
+    }
+  ]
+}

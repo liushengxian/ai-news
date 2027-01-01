@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2027-01-01",
   "reports": [
+    {
+      "date": "2027-01-01",
+      "title": "SpaceX 发布 Grok 5 Beta",
+      "count": 13
+    },
     {
       "date": "2026-12-30",
       "title": "OpenAI 拟对外出售自研芯片",
